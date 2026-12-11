@@ -9,7 +9,7 @@ For timestamped backups with a retention policy see [firebase-auth-backup](https
 Requires Node.js 22.23+ and `firebase-admin` 12+ (peer dependency).
 
 ```bash
-npm install github:danilozano413/firebase-auth-import firebase-admin
+npm install firebase-auth-import firebase-admin
 ```
 
 ## CLI
