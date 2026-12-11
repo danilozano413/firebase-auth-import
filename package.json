@@ -53,7 +53,7 @@
     },
     "homepage": "https://github.com/danilozano413/firebase-auth-import#readme",
     "dependencies": {
-        "firebase-auth-export": "github:danilozano413/firebase-auth-export"
+        "firebase-auth-export": "^1.0.0"
     },
     "peerDependencies": {
         "firebase-admin": ">=12"
